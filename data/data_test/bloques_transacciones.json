@@ -1,0 +1,583 @@
+[
+  {
+    "bloque_id": "BLK-900000",
+    "numero": 900000,
+    "timestamp_bloque": "2026-11-10T13:12:00Z",
+    "num_tx": 20,
+    "transacciones": [
+      {
+        "tx_hash": "0x000000010af01d9c",
+        "origen": "W_TEST_002",
+        "destino": "W_TEST_016",
+        "monto_btc": 0.443341,
+        "fee_btc": 0.000443,
+        "timestamp": "2026-11-10T08:18:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000000216924160",
+        "origen": "W_TEST_013",
+        "destino": "W_TEST_003",
+        "monto_btc": 0.838969,
+        "fee_btc": 0.000839,
+        "timestamp": "2026-11-10T09:03:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x00000003437fa92c",
+        "origen": "W_TEST_020",
+        "destino": "W_TEST_012",
+        "monto_btc": 0.601878,
+        "fee_btc": 0.000602,
+        "timestamp": "2026-11-10T09:49:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x00000004cc4ae30b",
+        "origen": "W_TEST_003",
+        "destino": "W_TEST_002",
+        "monto_btc": 1.966711,
+        "fee_btc": 0.001967,
+        "timestamp": "2026-11-10T10:23:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000002479c9d7db",
+        "origen": "W_CICLO_A",
+        "destino": "W_CICLO_B",
+        "monto_btc": 12.5,
+        "fee_btc": 0.002,
+        "timestamp": "2026-11-10T11:00:00Z",
+        "bloque_idx": 900002
+      },
+      {
+        "tx_hash": "0x00000005e0d09593",
+        "origen": "W_TEST_003",
+        "destino": "W_TEST_009",
+        "monto_btc": 1.043297,
+        "fee_btc": 0.001043,
+        "timestamp": "2026-11-10T11:04:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x00000025bb500d95",
+        "origen": "W_CICLO_B",
+        "destino": "W_CICLO_C",
+        "monto_btc": 12.45,
+        "fee_btc": 0.002,
+        "timestamp": "2026-11-10T11:08:00Z",
+        "bloque_idx": 900002
+      },
+      {
+        "tx_hash": "0x00000026c2ae4dbd",
+        "origen": "W_CICLO_C",
+        "destino": "W_CICLO_D",
+        "monto_btc": 12.4,
+        "fee_btc": 0.002,
+        "timestamp": "2026-11-10T11:16:00Z",
+        "bloque_idx": 900002
+      },
+      {
+        "tx_hash": "0x000000274f749e64",
+        "origen": "W_CICLO_D",
+        "destino": "W_CICLO_A",
+        "monto_btc": 12.35,
+        "fee_btc": 0.002,
+        "timestamp": "2026-11-10T11:24:00Z",
+        "bloque_idx": 900002
+      },
+      {
+        "tx_hash": "0x000000062ff44412",
+        "origen": "W_TEST_015",
+        "destino": "W_TEST_012",
+        "monto_btc": 1.019925,
+        "fee_btc": 0.00102,
+        "timestamp": "2026-11-10T11:51:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x000000074fd3162c",
+        "origen": "W_TEST_007",
+        "destino": "W_TEST_010",
+        "monto_btc": 1.581458,
+        "fee_btc": 0.001581,
+        "timestamp": "2026-11-10T12:33:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x000000283fa97416",
+        "origen": "W_SMURF_SRC",
+        "destino": "W_MULA_01",
+        "monto_btc": 1.4,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T13:02:00Z",
+        "bloque_idx": 900003
+      },
+      {
+        "tx_hash": "0x0000002a02729f35",
+        "origen": "W_SMURF_SRC",
+        "destino": "W_MULA_02",
+        "monto_btc": 1.4,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T13:04:00Z",
+        "bloque_idx": 900003
+      },
+      {
+        "tx_hash": "0x0000002c24320598",
+        "origen": "W_SMURF_SRC",
+        "destino": "W_MULA_03",
+        "monto_btc": 1.4,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T13:06:00Z",
+        "bloque_idx": 900003
+      },
+      {
+        "tx_hash": "0x00000029fbfb0200",
+        "origen": "W_MULA_01",
+        "destino": "W_SMURF_DST",
+        "monto_btc": 1.386,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T13:08:00Z",
+        "bloque_idx": 900003
+      },
+      {
+        "tx_hash": "0x0000002e27af5b80",
+        "origen": "W_SMURF_SRC",
+        "destino": "W_MULA_04",
+        "monto_btc": 1.4,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T13:08:00Z",
+        "bloque_idx": 900003
+      },
+      {
+        "tx_hash": "0x0000002b7cd176cc",
+        "origen": "W_MULA_02",
+        "destino": "W_SMURF_DST",
+        "monto_btc": 1.386,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T13:10:00Z",
+        "bloque_idx": 900003
+      },
+      {
+        "tx_hash": "0x000000304a680af9",
+        "origen": "W_SMURF_SRC",
+        "destino": "W_MULA_05",
+        "monto_btc": 1.4,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T13:10:00Z",
+        "bloque_idx": 900003
+      },
+      {
+        "tx_hash": "0x0000002d29a4b7ec",
+        "origen": "W_MULA_03",
+        "destino": "W_SMURF_DST",
+        "monto_btc": 1.386,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T13:12:00Z",
+        "bloque_idx": 900003
+      },
+      {
+        "tx_hash": "0x000000322c086963",
+        "origen": "W_SMURF_SRC",
+        "destino": "W_MULA_06",
+        "monto_btc": 1.4,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T13:12:00Z",
+        "bloque_idx": 900003
+      }
+    ]
+  },
+  {
+    "bloque_id": "BLK-900001",
+    "numero": 900001,
+    "timestamp_bloque": "2026-11-10T18:03:00Z",
+    "num_tx": 20,
+    "transacciones": [
+      {
+        "tx_hash": "0x0000002fdebd0bc8",
+        "origen": "W_MULA_04",
+        "destino": "W_SMURF_DST",
+        "monto_btc": 1.386,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T13:14:00Z",
+        "bloque_idx": 900003
+      },
+      {
+        "tx_hash": "0x000000315226cdfc",
+        "origen": "W_MULA_05",
+        "destino": "W_SMURF_DST",
+        "monto_btc": 1.386,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T13:16:00Z",
+        "bloque_idx": 900003
+      },
+      {
+        "tx_hash": "0x000000332a3cc907",
+        "origen": "W_MULA_06",
+        "destino": "W_SMURF_DST",
+        "monto_btc": 1.386,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T13:18:00Z",
+        "bloque_idx": 900003
+      },
+      {
+        "tx_hash": "0x00000008ac14d475",
+        "origen": "W_TEST_006",
+        "destino": "W_TEST_019",
+        "monto_btc": 0.533996,
+        "fee_btc": 0.000534,
+        "timestamp": "2026-11-10T13:23:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x000000342fe9fe6d",
+        "origen": "W_SMURF_DST",
+        "destino": "W_CICLO_B",
+        "monto_btc": 8.0,
+        "fee_btc": 0.002,
+        "timestamp": "2026-11-10T14:00:00Z",
+        "bloque_idx": 900004
+      },
+      {
+        "tx_hash": "0x000000358907d386",
+        "origen": "W_CICLO_B",
+        "destino": "EX_NOKYC_1",
+        "monto_btc": 7.95,
+        "fee_btc": 0.002,
+        "timestamp": "2026-11-10T14:07:00Z",
+        "bloque_idx": 900004
+      },
+      {
+        "tx_hash": "0x00000009132dca10",
+        "origen": "W_TEST_013",
+        "destino": "W_TEST_009",
+        "monto_btc": 0.666096,
+        "fee_btc": 0.000666,
+        "timestamp": "2026-11-10T14:18:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000000afb92911d",
+        "origen": "W_TEST_011",
+        "destino": "W_TEST_002",
+        "monto_btc": 2.081236,
+        "fee_btc": 0.002081,
+        "timestamp": "2026-11-10T14:53:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000000b6bc3051b",
+        "origen": "W_TEST_011",
+        "destino": "W_TEST_014",
+        "monto_btc": 0.305543,
+        "fee_btc": 0.000306,
+        "timestamp": "2026-11-10T15:39:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000003665f52f36",
+        "origen": "W_PEEL_1",
+        "destino": "EX_NOKYC_1",
+        "monto_btc": 2.0,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T16:02:00Z",
+        "bloque_idx": 900005
+      },
+      {
+        "tx_hash": "0x00000037eaa7cc59",
+        "origen": "W_PEEL_1",
+        "destino": "W_PEEL_2",
+        "monto_btc": 17.8,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T16:05:00Z",
+        "bloque_idx": 900005
+      },
+      {
+        "tx_hash": "0x00000038a0bbf0a4",
+        "origen": "W_PEEL_2",
+        "destino": "EX_NOKYC_1",
+        "monto_btc": 1.78,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T16:12:00Z",
+        "bloque_idx": 900005
+      },
+      {
+        "tx_hash": "0x00000039a38afe54",
+        "origen": "W_PEEL_2",
+        "destino": "W_PEEL_3",
+        "monto_btc": 15.842,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T16:15:00Z",
+        "bloque_idx": 900005
+      },
+      {
+        "tx_hash": "0x0000000c1d00f8ec",
+        "origen": "W_TEST_019",
+        "destino": "W_TEST_011",
+        "monto_btc": 1.690281,
+        "fee_btc": 0.00169,
+        "timestamp": "2026-11-10T16:22:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000003a09997033",
+        "origen": "W_PEEL_3",
+        "destino": "EX_NOKYC_1",
+        "monto_btc": 1.5842,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T16:22:00Z",
+        "bloque_idx": 900005
+      },
+      {
+        "tx_hash": "0x0000003bac1cb5ed",
+        "origen": "W_PEEL_3",
+        "destino": "W_PEEL_4",
+        "monto_btc": 14.09938,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T16:25:00Z",
+        "bloque_idx": 900005
+      },
+      {
+        "tx_hash": "0x0000003c76a847b5",
+        "origen": "W_PEEL_4",
+        "destino": "EX_NOKYC_1",
+        "monto_btc": 1.409938,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T16:32:00Z",
+        "bloque_idx": 900005
+      },
+      {
+        "tx_hash": "0x0000003de3b97147",
+        "origen": "W_PEEL_4",
+        "destino": "W_PEEL_5",
+        "monto_btc": 12.548448,
+        "fee_btc": 0.001,
+        "timestamp": "2026-11-10T16:35:00Z",
+        "bloque_idx": 900005
+      },
+      {
+        "tx_hash": "0x0000000d5f3977ac",
+        "origen": "W_TEST_013",
+        "destino": "W_TEST_016",
+        "monto_btc": 0.772468,
+        "fee_btc": 0.000772,
+        "timestamp": "2026-11-10T17:05:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000000eea305c6b",
+        "origen": "W_TEST_008",
+        "destino": "W_TEST_019",
+        "monto_btc": 0.767443,
+        "fee_btc": 0.000767,
+        "timestamp": "2026-11-10T18:03:00Z",
+        "bloque_idx": 900000
+      }
+    ]
+  },
+  {
+    "bloque_id": "BLK-900002",
+    "numero": 900002,
+    "timestamp_bloque": "2026-11-11T09:02:00Z",
+    "num_tx": 20,
+    "transacciones": [
+      {
+        "tx_hash": "0x0000000ff1d6b703",
+        "origen": "W_TEST_019",
+        "destino": "W_TEST_014",
+        "monto_btc": 1.088591,
+        "fee_btc": 0.001089,
+        "timestamp": "2026-11-10T18:49:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x00000010d3def843",
+        "origen": "W_TEST_008",
+        "destino": "W_TEST_005",
+        "monto_btc": 1.309762,
+        "fee_btc": 0.00131,
+        "timestamp": "2026-11-10T19:32:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000001107528d65",
+        "origen": "W_TEST_002",
+        "destino": "W_TEST_005",
+        "monto_btc": 1.624498,
+        "fee_btc": 0.001624,
+        "timestamp": "2026-11-10T20:05:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000001284bc51c1",
+        "origen": "W_TEST_014",
+        "destino": "W_TEST_003",
+        "monto_btc": 1.046805,
+        "fee_btc": 0.001047,
+        "timestamp": "2026-11-10T20:58:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x000000130066da73",
+        "origen": "W_TEST_015",
+        "destino": "W_TEST_018",
+        "monto_btc": 2.432034,
+        "fee_btc": 0.002432,
+        "timestamp": "2026-11-10T21:39:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x000000145fea8a6e",
+        "origen": "W_TEST_001",
+        "destino": "W_TEST_005",
+        "monto_btc": 1.914563,
+        "fee_btc": 0.001915,
+        "timestamp": "2026-11-10T22:33:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x000000156a731cf0",
+        "origen": "W_TEST_011",
+        "destino": "W_TEST_004",
+        "monto_btc": 1.171698,
+        "fee_btc": 0.001172,
+        "timestamp": "2026-11-10T23:10:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x00000016f8f30222",
+        "origen": "W_TEST_015",
+        "destino": "W_TEST_001",
+        "monto_btc": 2.433937,
+        "fee_btc": 0.002434,
+        "timestamp": "2026-11-10T23:54:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000001705f02291",
+        "origen": "W_TEST_006",
+        "destino": "W_TEST_018",
+        "monto_btc": 2.195719,
+        "fee_btc": 0.002196,
+        "timestamp": "2026-11-11T00:34:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x00000018c4f7b775",
+        "origen": "W_TEST_010",
+        "destino": "W_TEST_018",
+        "monto_btc": 0.617441,
+        "fee_btc": 0.000617,
+        "timestamp": "2026-11-11T01:35:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x00000019e218f9da",
+        "origen": "W_TEST_012",
+        "destino": "W_TEST_006",
+        "monto_btc": 2.390724,
+        "fee_btc": 0.002391,
+        "timestamp": "2026-11-11T02:18:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000001a11231705",
+        "origen": "W_TEST_017",
+        "destino": "W_TEST_001",
+        "monto_btc": 0.911767,
+        "fee_btc": 0.000912,
+        "timestamp": "2026-11-11T03:05:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000001bb71c089c",
+        "origen": "W_TEST_001",
+        "destino": "W_TEST_005",
+        "monto_btc": 2.214996,
+        "fee_btc": 0.002215,
+        "timestamp": "2026-11-11T03:42:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000001cdf30a2de",
+        "origen": "W_TEST_010",
+        "destino": "W_TEST_008",
+        "monto_btc": 0.716048,
+        "fee_btc": 0.000716,
+        "timestamp": "2026-11-11T04:17:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000001d6c80ead0",
+        "origen": "W_TEST_019",
+        "destino": "W_TEST_003",
+        "monto_btc": 1.869983,
+        "fee_btc": 0.00187,
+        "timestamp": "2026-11-11T05:03:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000001e89b83d9e",
+        "origen": "W_TEST_003",
+        "destino": "W_TEST_019",
+        "monto_btc": 0.45172,
+        "fee_btc": 0.000452,
+        "timestamp": "2026-11-11T05:50:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x0000001f0ad07bf0",
+        "origen": "W_TEST_016",
+        "destino": "W_TEST_019",
+        "monto_btc": 0.772883,
+        "fee_btc": 0.000773,
+        "timestamp": "2026-11-11T06:36:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x00000020181fb8c3",
+        "origen": "W_TEST_020",
+        "destino": "W_TEST_014",
+        "monto_btc": 2.332947,
+        "fee_btc": 0.002333,
+        "timestamp": "2026-11-11T07:22:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x000000212e872539",
+        "origen": "W_TEST_007",
+        "destino": "W_TEST_011",
+        "monto_btc": 2.488601,
+        "fee_btc": 0.002489,
+        "timestamp": "2026-11-11T08:13:00Z",
+        "bloque_idx": 900000
+      },
+      {
+        "tx_hash": "0x00000022cc73d7a4",
+        "origen": "W_TEST_012",
+        "destino": "W_TEST_016",
+        "monto_btc": 1.210992,
+        "fee_btc": 0.001211,
+        "timestamp": "2026-11-11T09:02:00Z",
+        "bloque_idx": 900000
+      }
+    ]
+  },
+  {
+    "bloque_id": "BLK-900003",
+    "numero": 900003,
+    "timestamp_bloque": "2026-11-11T09:33:00Z",
+    "num_tx": 1,
+    "transacciones": [
+      {
+        "tx_hash": "0x000000233c919835",
+        "origen": "W_TEST_008",
+        "destino": "W_TEST_009",
+        "monto_btc": 0.944501,
+        "fee_btc": 0.000945,
+        "timestamp": "2026-11-11T09:33:00Z",
+        "bloque_idx": 900000
+      }
+    ]
+  }
+]

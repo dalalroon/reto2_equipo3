@@ -1,0 +1,57 @@
+{
+  "dataset": "data_test",
+  "total_nodos": 39,
+  "total_transacciones": 61,
+  "ciclo_esperado": {
+    "ruta": [
+      "W_CICLO_A",
+      "W_CICLO_B",
+      "W_CICLO_C",
+      "W_CICLO_D",
+      "W_CICLO_A"
+    ],
+    "saltos": 4
+  },
+  "smurfing_esperado": {
+    "origen": "W_SMURF_SRC",
+    "destino": "W_SMURF_DST",
+    "num_mulas": 6,
+    "mulas": [
+      "W_MULA_01",
+      "W_MULA_02",
+      "W_MULA_03",
+      "W_MULA_04",
+      "W_MULA_05",
+      "W_MULA_06"
+    ]
+  },
+  "ruta_no_kyc_esperada": {
+    "origen": "W_SMURF_DST",
+    "destino_exchange": "EX_NOKYC_1",
+    "camino": [
+      "W_SMURF_DST",
+      "W_CICLO_B",
+      "EX_NOKYC_1"
+    ]
+  },
+  "peeling_chain_esperada": {
+    "cadena_principales": [
+      "W_PEEL_1",
+      "W_PEEL_2",
+      "W_PEEL_3",
+      "W_PEEL_4",
+      "W_PEEL_5"
+    ],
+    "exchange_destino": "EX_NOKYC_1",
+    "fraccion_desvio_aprox": 0.1,
+    "fraccion_avance_aprox": 0.89
+  },
+  "nodos_puente_candidatos_h1": [
+    "W_CICLO_B",
+    "W_CICLO_C",
+    "W_SMURF_DST",
+    "W_PEEL_2",
+    "W_PEEL_3",
+    "W_PEEL_4"
+  ]
+}
