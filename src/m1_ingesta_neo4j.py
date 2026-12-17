@@ -11,7 +11,8 @@ DB = "neo4j"
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = Path(os.environ.get("DATA_DIR", BASE_DIR / "data"))
-RUTA_CSV_DEFECTO = DATA_DIR / "data_forense" / "nodos_carteras.csv"
+RUTA_CSV_DEFECTO = DATA_DIR / "data_test" / "nodos_carteras.csv"
+RUTA_CSV_FORENSE = DATA_DIR / "data_forense" / "nodos_carteras.csv"
 
 COLUMNAS_REQUERIDAS = {"wallet_id", "tipo", "kyc", "pais_registro", "riesgo_previo"}
 
