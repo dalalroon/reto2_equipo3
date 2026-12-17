@@ -1,5 +1,6 @@
 import argparse
 import os
+import json
 from pathlib import Path
 
 import pandas as pd
@@ -11,8 +12,8 @@ DB = "neo4j"
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = Path(os.environ.get("DATA_DIR", BASE_DIR / "data"))
-RUTA_CSV_DEFECTO = DATA_DIR / "data_forense" / "nodos_carteras.csv"
-
+RUTA_CSV_DEFECTO = DATA_DIR / "data_test" / "nodos_carteras.csv"
+RUTA_JSON_DEFECTO = DATA_DIR / "data_test" / "bloques_transacciones.json"
 COLUMNAS_REQUERIDAS = {"wallet_id", "tipo", "kyc", "pais_registro", "riesgo_previo"}
 
 CONSULTA_WALLET = """
@@ -36,6 +37,17 @@ CONSULTAS_POR_TIPO = {
     "Exchange": CONSULTA_EXCHANGE,
 }
 
+CONSULTA_TRANSFIERE = """
+UNWIND $filas AS fila
+MATCH (a:Wallet|Exchange {id: fila.origen})
+MATCH (b:Wallet|Exchange {id: fila.destino})
+MERGE (a)-[t:TRANSFIERE {tx_hash: fila.tx_hash}]->(b)
+SET t.monto_btc  = fila.monto_btc,
+    t.fee_btc    = fila.fee_btc,
+    t.timestamp  = fila.timestamp,
+    t.bloque_idx = fila.bloque_idx
+RETURN count(t) AS creadas
+"""
 
 def limpiar_base_datos(driver):
     with driver.session(database=DB) as session:
@@ -157,8 +169,44 @@ def _parsear_argumentos():
         default=500,
         help="Registros por lote para UNWIND (por defecto: 500)",
     )
+    parser.add_argument(
+        "--bloques",
+        default=str(RUTA_JSON_DEFECTO),
+        help=f"Ruta al JSON de bloques (por defecto: {RUTA_JSON_DEFECTO})",
+    )
     return parser.parse_args()
 
+def aplanar_bloques(ruta_json):
+    with open(ruta_json, encoding="utf-8") as f:
+        bloques = json.load(f)
+
+    filas = []
+    for bloque in bloques:  
+        for tx in bloque.get("transacciones", []):
+            filas.append(
+                {
+                    "tx_hash": str(tx["tx_hash"]).strip(),
+                    "origen": str(tx["origen"]).strip(),
+                    "destino": str(tx["destino"]).strip(),
+                    "monto_btc": float(tx.get("monto_btc") or 0.0),
+                    "fee_btc": float(tx.get("fee_btc") or 0.0),
+                    "timestamp": tx.get("timestamp"),
+                    "bloque_idx": int(tx.get("bloque_idx")),
+                }
+            )
+    return filas
+
+def cargar_transferencias(driver, ruta_json=RUTA_JSON_DEFECTO, batch_size=1000):
+    filas = aplanar_bloques(ruta_json)
+    creadas = 0
+    with driver.session(database=DB) as session:
+        for inicio in range(0, len(filas), batch_size):
+            lote = filas[inicio : inicio + batch_size]
+            creadas += session.execute_write(
+                lambda tx, l=lote: tx.run(CONSULTA_TRANSFIERE, filas=l).single()["creadas"]
+            )
+
+    return len(filas), creadas
 
 if __name__ == "__main__":
     args = _parsear_argumentos()
@@ -169,3 +217,8 @@ if __name__ == "__main__":
         resumen = cargar_nodos_carteras(driver, args.csv, args.batch_size)
         for tipo, cantidad in resumen.items():
             print(f"{tipo}: {cantidad} nodos cargados")
+        
+        total, creadas = cargar_transferencias(driver, args.bloques)
+        print(f"TRANSFIERE: {creadas} relaciones creadas de {total} transacciones")
+        if creadas < total:
+            print(f"Aviso: {total - creadas} transacciones descartadas (cartera origen/destino inexistente)")
