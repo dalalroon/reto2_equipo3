@@ -16,7 +16,7 @@ services:
     networks:
       - ${DOCKER_NETWORK_NAME:-shared-network}
   python-server:
-    image: python:3.11-alpine
+    build: .
     container_name: python-server
     restart: unless-stopped
     #env_file:
@@ -28,10 +28,6 @@ services:
       - ./data:/app/data
       - ./requirements.txt:/app/requirements.txt
     working_dir: /app
-    # Instala las dependencias y luego se queda escuchando/vivo
-    command: >
-      sh -c "if [ -f requirements.txt ]; then pip install --no-cache-dir -r requirements.txt; fi &&
-             tail -f /dev/null"
     environment:
       - PYTHONUNBUFFERED=1
       - DATA_DIR=/app/data
